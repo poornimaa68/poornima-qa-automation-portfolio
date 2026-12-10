@@ -1,0 +1,1 @@
+{"description":"Playwright end-to-end tests in plain JavaScript against public demo sites","devDependencies":{"@playwright/test":"1.65.2"},"name":"playwright-automation","scripts":{"test":"npx playwright test","test:headed":"npx playwright test --headed"},"version":"1.0.0"}

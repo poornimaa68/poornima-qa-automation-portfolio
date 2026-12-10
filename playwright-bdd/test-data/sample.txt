@@ -1,0 +1,3 @@
+This is a sample file for the file upload test.
+It is only used to check that the-internet upload page
+accepts a text file and shows its name back.

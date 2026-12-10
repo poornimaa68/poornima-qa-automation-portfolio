@@ -1,0 +1,6 @@
+Hello from the QA automation portfolio.
+This is a small sample file used by the file-upload test
+on https://the-internet.herokuapp.com/upload.
+
+If the upload works, the site should show the file name
+"sample.txt" on the confirmation page.

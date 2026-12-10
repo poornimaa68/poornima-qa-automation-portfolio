@@ -1,0 +1,30 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium Java Practice Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.poornima.qa.listeners.ExtentReportListener"/>
+        <!-- Allure's TestNG listener. The javaagent in the pom covers
+             @Step/@Attachment weaving; this wires the suite events so
+             target/allure-results is actually written -->
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="SauceDemo">
+        <classes>
+            <class name="com.poornima.qa.tests.LoginTests"/>
+            <class name="com.poornima.qa.tests.CartCheckoutTests"/>
+        </classes>
+    </test>
+    <test name="The Internet">
+        <classes>
+            <class name="com.poornima.qa.tests.DropdownTests"/>
+            <class name="com.poornima.qa.tests.CheckboxesTests"/>
+            <class name="com.poornima.qa.tests.DynamicLoadingTests"/>
+            <class name="com.poornima.qa.tests.FileUploadTests"/>
+        </classes>
+    </test>
+    <test name="DemoQA and OrangeHRM">
+        <classes>
+            <class name="com.poornima.qa.tests.PracticeFormTests"/>
+            <class name="com.poornima.qa.tests.OrangeHrmTests"/>
+        </classes>
+    </test>
+</suite>

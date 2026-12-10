@@ -1,0 +1,4 @@
+Sample file for the Selenium file upload test.
+This file is uploaded to the-internet.herokuapp.com/upload
+and the test verifies the site reports the name back.
+Line three, just to make it a real file.
