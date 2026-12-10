@@ -1,0 +1,26 @@
+# Build output
+target/
+test-output/
+allure-results/
+*.log
+logs/
+
+# Node
+node_modules/
+playwright-report/
+test-results/
+.features-gen/
+cucumber-report.html
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screenshots from failed runs
+target/screenshots/
