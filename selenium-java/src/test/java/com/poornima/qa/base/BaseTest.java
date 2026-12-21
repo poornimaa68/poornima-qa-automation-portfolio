@@ -28,7 +28,8 @@ public class BaseTest {
 
         ChromeOptions options = new ChromeOptions();
         // headless is the default so the suite runs in CI and on machines
-        // without a display — pass -Dheadless=false to watch it run locally
+        // without a display — pass -Dheadless=false to watch it run locally  
+        //Test commit
         if (Boolean.parseBoolean(System.getProperty("headless", "true"))) {
             options.addArguments("--headless=new");
         }
