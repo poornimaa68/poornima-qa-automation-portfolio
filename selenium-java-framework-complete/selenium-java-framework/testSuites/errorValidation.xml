@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Error Validation Suite">
+  <listeners>
+    <listener class-name="com.poornima.qa.TestComponents.Listeners"/>
+  </listeners>
+  <test name="Error Validation Suite Tests">
+    <groups><run>
+        <include name="errorValidation"/>
+      </run></groups>
+    <classes>
+      <class name="com.poornima.qa.tests.ErrorValidationTest"/>
+    </classes>
+  </test>
+</suite>

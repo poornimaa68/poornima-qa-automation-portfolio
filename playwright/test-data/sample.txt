@@ -1,3 +1,0 @@
-Playwright upload test file
-This is a small sample file used by the file upload test.
-Line three — just here so the file isn't a single line.

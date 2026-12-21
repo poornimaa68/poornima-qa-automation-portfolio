@@ -1,0 +1,8 @@
+target/
+reports/*
+!reports/.gitkeep
+logs/
+test-output/
+*.log
+.idea/
+*.iml

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite">
+  <listeners>
+    <listener class-name="com.poornima.qa.TestComponents.Listeners"/>
+  </listeners>
+  <test name="Regression Suite Tests">
+    <groups><run>
+        <include name="regression"/>
+      </run></groups>
+    <classes>
+      <class name="com.poornima.qa.tests.LoginTest"/>
+      <class name="com.poornima.qa.tests.CartTest"/>
+      <class name="com.poornima.qa.tests.CheckoutTest"/>
+      <class name="com.poornima.qa.tests.ErrorValidationTest"/>
+      <class name="com.poornima.qa.tests.OrangeHrmLoginTest"/>
+      <class name="com.poornima.qa.tests.TheInternetTest"/>
+      <class name="com.poornima.qa.tests.FileUploadTest"/>
+      <class name="com.poornima.qa.tests.DemoQaFormTest"/>
+    </classes>
+  </test>
+</suite>
